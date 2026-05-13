@@ -1,0 +1,15 @@
+{
+  "seed": 1,
+  "geo_subsample": 20000,
+  "min_degree": 1,
+  "n_demand": 300,
+  "q_origins": 8,
+  "xi_mode": "degree_gamma_mix",
+  "p_scenario": "degree_linear",
+  "stats": {
+    "geo_sample_rows": 20000,
+    "after_degree_filter": 20000,
+    "xi_mean": 0.9999999999999998,
+    "p_hit_mean": 0.5550666666666665
+  }
+}
