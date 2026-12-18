@@ -1,0 +1,5 @@
+numpy
+pandas
+openpyxl
+matplotlib
+mosek>=11.0,<12

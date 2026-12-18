@@ -1,0 +1,27 @@
+{
+  "seed": 1,
+  "geo_subsample": 50000,
+  "min_degree": 2,
+  "region": {
+    "name": "western_central_europe",
+    "lat_min": 47.0,
+    "lat_max": 53.8,
+    "lon_min": -1.8,
+    "lon_max": 10.8
+  },
+  "n_demand": 80,
+  "q_origins": 3,
+  "xi_mode": "degree_gamma_mix",
+  "p_scenario": "degree_linear",
+  "origin_targets": [
+    "Amsterdam",
+    "Frankfurt",
+    "London"
+  ],
+  "stats": {
+    "geo_sample_rows": 50000,
+    "after_region_degree_filter": 316,
+    "xi_mean": 1.0000000000000002,
+    "p_hit_mean": 0.5581658347199112
+  }
+}

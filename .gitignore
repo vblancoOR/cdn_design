@@ -1,0 +1,12 @@
+to_remove/
+data/raw_caida/
+.DS_Store
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+results/new_tests_laptop/
+# results: only those of the new version are published
+results/*
+!results/new/
+results/new/run.log
+analysis/Untitled-2.ipynb
